@@ -1,0 +1,14 @@
+id,name,lat,lon,demand
+0,Depot,29.7604,-95.3698,0
+1,Central Library,29.7604,-95.3698,20
+2,Jesse H. Jones Building,29.7580,-95.3650,15
+3,Stanaker Branch Library,29.8262,-95.4264,10
+4,Aldine Branch Library,29.9012,-95.3817,12
+5,Blue Ridge Branch Library,29.6615,-95.4123,9
+6,Looscan Branch Library,29.7445,-95.3992,11
+7,Freed-Montrose Library,29.7478,-95.3916,14
+8,Robinson-Westchase Library,29.7372,-95.5595,13
+9,Kingwood Branch Library,30.0572,-95.1842,18
+10,Clear Lake Library,29.5646,-95.0900,16
+11,Vincent Branch Library,29.7075,-95.3205,10
+12,Young Library,29.6933,-95.2770,9

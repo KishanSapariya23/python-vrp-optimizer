@@ -1,0 +1,57 @@
+{
+  "dataset": {
+    "csv_path": "dallas_foodbank_mixed_fleet_120.csv",
+    "column_map": {
+      "id": "id",
+      "name": "name",
+      "lat": "lat",
+      "lon": "lon",
+      "demand": "demand"
+    },
+    "depot_selector": {
+      "by": "id",
+      "value": 0
+    },
+    "force_depot_zero_demand": true
+  },
+  "vehicles": {
+    "count": 14,
+    "capacity": 185,
+    "capacities": [
+      80,
+      80,
+      80,
+      95,
+      95,
+      110,
+      110,
+      125,
+      125,
+      145,
+      145,
+      165,
+      165,
+      185
+    ]
+  },
+  "routing": {
+    "traffic_provider": "haversine",
+    "mapbox_access_token": "",
+    "route_balance_coefficient": 130
+  },
+  "search": {
+    "time_limit_seconds": 90,
+    "first_solution_strategy": "PATH_CHEAPEST_ARC",
+    "local_search_metaheuristic": "GUIDED_LOCAL_SEARCH"
+  },
+  "constraints": {
+    "capacity_enabled": true,
+    "max_route_distance_m": 170000,
+    "max_stops_per_vehicle": null,
+    "allow_node_dropping": false,
+    "drop_node_penalty": 1000000
+  },
+  "output": {
+    "auto_open_map": false
+  }
+}
